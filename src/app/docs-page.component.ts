@@ -9,18 +9,26 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
   imports: [CommonModule, RouterLink],
   template: `
     <div class="min-h-screen bg-[#f7f5f2] text-slate-900">
-      <header class="sticky top-0 z-40 border-b border-slate-200/70 bg-[#f7f5f2]/80 backdrop-blur">
-        <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-          <div class="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.2em] text-slate-800">
+      <header class="border-b border-slate-200/70 bg-[#f7f5f2]/80 backdrop-blur">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+          <a class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-800" routerLink="/">
             Generate UI
+          </a>
+          <div class="hidden items-center gap-6 text-sm text-slate-600 md:flex">
+            <a class="transition hover:text-slate-900" routerLink="/">Home</a>
+            <a class="transition hover:text-slate-900" routerLink="/plan/dev">Dev Plan</a>
+            <a class="transition hover:text-slate-900" routerLink="/docs">Docs</a>
+            <a class="transition hover:text-slate-900" href="https://github.com" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
           </div>
           <a
             class="rounded-full border border-slate-300/70 bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
-            routerLink="/"
+            routerLink="/plan/dev"
           >
-            Back to Home
+            Dev Plan
           </a>
-        </div>
+        </nav>
       </header>
 
       <main class="mx-auto max-w-5xl px-6 py-12">

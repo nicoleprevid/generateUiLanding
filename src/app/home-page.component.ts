@@ -3,7 +3,8 @@ import { CommonModule } from '@angular/common';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
 
-export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
+export const STACKBLITZ_URL =
+  'https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?description=An%20angular-cli%20project%20based%20on%20@angular/animations,%20@angular/common,%20@angular/compiler,%20@angular/core,%20@angular/forms,%20@angular/platform-browser,%20@angular/platform-browser-dynamic,%20@angular/router,%20core-js,%20rxjs,%20tslib%20and%20zone.js&file=.gitignore&template=node&title=Angular%20Starter';
 
 @Component({
   selector: 'app-home-page',
@@ -34,6 +35,7 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
             <a class="transition hover:text-slate-900" href="#product">Product</a>
             <a class="transition hover:text-slate-900" href="#demo">Demo</a>
             <a class="transition hover:text-slate-900" href="#pricing">Pricing</a>
+            <a class="transition hover:text-slate-900" routerLink="/plan/dev">Dev Plan</a>
             <a class="transition hover:text-slate-900" routerLink="/docs">Docs</a>
             <a
               class="transition hover:text-slate-900"
@@ -63,7 +65,7 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
                 Angular-ready
               </div>
               <h1 class="text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-                Generate backoffice screens from your OpenAPI spec.
+                Turn your OpenAPI into a functional backoffice app.
               </h1>
               <p class="text-lg text-slate-600 sm:text-xl">
                 CRUD pages, tables, and forms in minutes — regenerate safely when your API changes.
@@ -175,9 +177,21 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
             <div class="grid gap-4 md:grid-cols-3">
               <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">01</p>
-                <h3 class="mt-4 text-lg font-semibold text-slate-900">Generate schemas first</h3>
+                <h3 class="mt-4 text-lg font-semibold text-slate-900">Install</h3>
                 <p class="mt-3 text-sm text-slate-600">
-                  Run to create <span class="text-slate-900">screens.json</span> and routes metadata.
+                  Install the CLI in your project before running generation commands.
+                </p>
+                <span
+                  class="mt-4 inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-700 shadow-sm"
+                >
+                  install
+                </span>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
+                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">02</p>
+                <h3 class="mt-4 text-lg font-semibold text-slate-900">Generate UI</h3>
+                <p class="mt-3 text-sm text-slate-600">
+                  Run generation to create screens and routes from your OpenAPI spec.
                 </p>
                 <span
                   class="mt-4 inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-700 shadow-sm"
@@ -186,27 +200,15 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
                 </span>
               </div>
               <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
-                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">02</p>
-                <h3 class="mt-4 text-lg font-semibold text-slate-900">Review screens.json</h3>
-                <p class="mt-3 text-sm text-slate-600">
-                  Adjust names, routes, and required params before generating code.
-                </p>
-                <span
-                  class="mt-4 inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-700 shadow-sm"
-                >
-                  screens.json
-                </span>
-              </div>
-              <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">03</p>
-                <h3 class="mt-4 text-lg font-semibold text-slate-900">Generate Angular code</h3>
+                <h3 class="mt-4 text-lg font-semibold text-slate-900">Customize freely</h3>
                 <p class="mt-3 text-sm text-slate-600">
-                  Run and iterate safely on the generated UI.
+                  You can change form rules in schemas and edit Angular code freely after generation.
                 </p>
                 <span
                   class="mt-4 inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-700 shadow-sm"
                 >
-                  generate-ui angular
+                  schemas + angular
                 </span>
               </div>
             </div>
@@ -225,8 +227,8 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
             </div>
             <div class="grid gap-4 sm:grid-cols-2">
               <div class="rounded-2xl border border-slate-200 bg-white/80 p-5 shadow-sm backdrop-blur">
-                <h3 class="text-base font-semibold text-slate-900">CRUD screens that look like a real product</h3>
-                <p class="mt-2 text-sm text-slate-600">Polished layouts, readable spacing, usable defaults.</p>
+                <h3 class="text-base font-semibold text-slate-900">CRUD screens + menu that look like a real product</h3>
+                <p class="mt-2 text-sm text-slate-600">Polished layouts, readable spacing, usable defaults, and built-in menu navigation.</p>
               </div>
               <div class="rounded-2xl border border-slate-200 bg-white/80 p-5 shadow-sm backdrop-blur">
                 <h3 class="text-base font-semibold text-slate-900">Regenerate safely</h3>
@@ -251,14 +253,17 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
             <div class="space-y-3">
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Pricing</p>
               <h2 class="text-3xl font-semibold text-slate-900 sm:text-4xl">Ship fast, scale safely.</h2>
+              <p class="text-slate-600">Clear plan comparison: Free for evaluation, Dev for real iteration.</p>
             </div>
-            <div class="grid gap-4 lg:grid-cols-3">
+            <div class="grid gap-4 lg:grid-cols-2">
               <div class="flex h-full flex-col rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
                 <h3 class="text-lg font-semibold text-slate-900">Free</h3>
-                <p class="mt-2 text-sm text-slate-600">For proofs of concept.</p>
+                <p class="mt-2 text-sm text-slate-600">Best for quick evaluation.</p>
                 <div class="mt-6 space-y-2 text-sm text-slate-600">
-                  <p>1 project</p>
-                  <p>2 generations total</p>
+                  <p>1 generation only (<span class="font-semibold text-slate-900">maxGenerations: 1</span>)</p>
+                  <p>No safe regeneration</p>
+                  <p>No UI overrides protection</p>
+                  <p>No intelligent admin generation</p>
                 </div>
                 <button
                   class="mt-8 rounded-full border border-slate-300/70 bg-white px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
@@ -272,34 +277,43 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
                 <h3 class="text-lg font-semibold text-white">Dev</h3>
                 <p class="mt-2 text-3xl font-semibold text-white">$39/mo</p>
                 <div class="mt-6 space-y-2 text-sm text-slate-200">
-                  <p>Unlimited generations</p>
-                  <p>Regenerate when API changes</p>
-                  <p>Better templates</p>
+                  <p>Unlimited generations (<span class="font-semibold text-white">maxGenerations: -1</span>)</p>
+                  <p>Safe regeneration enabled</p>
+                  <p>UI overrides protection enabled</p>
+                  <p>Intelligent admin generation enabled</p>
                 </div>
                 <button
                   class="mt-8 rounded-full bg-white px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 transition hover:bg-slate-100"
+                  routerLink="/plan/dev"
                 >
                   Get Dev
                 </button>
               </div>
-              <div class="flex h-full flex-col rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
-                <h3 class="text-lg font-semibold text-slate-900">Team</h3>
-                <p class="mt-2 text-3xl font-semibold text-slate-900">$299/mo</p>
-                <div class="mt-6 space-y-2 text-sm text-slate-600">
-                  <p>Multi-user</p>
-                  <p>Premium templates</p>
-                  <p>Basic support</p>
+            </div>
+            <div class="grid gap-4 lg:grid-cols-2">
+              <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
+                <h3 class="text-base font-semibold text-slate-900">What these Dev features mean</h3>
+                <div class="mt-4 space-y-2 text-sm text-slate-600">
+                  <p><span class="font-semibold text-slate-900">Safe regeneration:</span> regeneration does not blindly overwrite overlay decisions.</p>
+                  <p><span class="font-semibold text-slate-900">UI overrides protection:</span> manual customizations are preserved across regenerations.</p>
+                  <p><span class="font-semibold text-slate-900">Intelligent admin generation:</span> admin-style list screens are inferred from entities/endpoints.</p>
+                  <p><span class="font-semibold text-slate-900">Unlimited generations:</span> no generation cap while subscription is active.</p>
                 </div>
-                <button
-                  class="mt-8 rounded-full border border-slate-300/70 bg-white px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
-                >
-                  Get Team
-                </button>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/80 p-6 shadow-sm backdrop-blur">
+                <h3 class="text-base font-semibold text-slate-900">How Dev access works</h3>
+                <div class="mt-4 space-y-2 text-sm text-slate-600">
+                  <p>Dev features unlock only when user is logged in and billing is active/trial-active.</p>
+                  <p>Login alone is not enough to unlock paid entitlements.</p>
+                </div>
+                <div class="mt-4 space-y-2 text-sm text-slate-600">
+                  <p>1. Install CLI</p>
+                  <p>2. Login: <span class="font-semibold text-slate-900">generate-ui login</span></p>
+                  <p>3. Complete billing or start trial</p>
+                  <p>4. Run: <span class="font-semibold text-slate-900">generate-ui generate</span></p>
+                </div>
               </div>
             </div>
-            <p class="text-sm text-slate-500">
-              Need Enterprise (SSO, SLA, custom templates)? Contact.
-            </p>
           </div>
         </section>
 
@@ -334,10 +348,10 @@ export const STACKBLITZ_URL = 'https://stackblitz.com/edit/SEU-PROJETO';
                 class="rounded-2xl border border-slate-200 bg-white/80 p-5 text-sm text-slate-600 shadow-sm backdrop-blur"
               >
                 <summary class="cursor-pointer text-base font-semibold text-slate-900">
-                  Can teams standardize templates?
+                  Can we customize generated UI components?
                 </summary>
                 <p class="mt-3 text-slate-600">
-                  Teams can publish custom templates and keep UI consistent across products.
+                  Yes. The generated UI is componentized and isolated, so teams can edit each UI component freely.
                 </p>
               </details>
             </div>
