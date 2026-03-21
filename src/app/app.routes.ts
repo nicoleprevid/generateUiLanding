@@ -13,7 +13,7 @@ export const routes: Routes = [
       seo: {
         title: 'Generate UI | Gere interfaces Angular a partir do seu OpenAPI',
         description:
-          'Generate UI transforma especificacoes OpenAPI em telas Angular, rotas, servicos tipados e fluxos CRUD prontos para evoluir.',
+          'Generate UI transforma especificacoes OpenAPI em telas Angular, servicos Angular gerados, rotas e fluxos CRUD prontos para evoluir.',
         robots: 'index, follow'
       }
     }
@@ -25,7 +25,7 @@ export const routes: Routes = [
       seo: {
         title: 'Docs Generate UI | CLI para gerar telas Angular via OpenAPI',
         description:
-          'Aprenda a usar o Generate UI CLI para gerar CRUDs, rotas, DTOs e servicos Angular a partir do seu arquivo OpenAPI.',
+          'Aprenda a usar o Generate UI CLI para gerar CRUDs, rotas, DTOs e servicos Angular gerados a partir do seu arquivo OpenAPI.',
         robots: 'index, follow'
       }
     }

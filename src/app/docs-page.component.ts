@@ -46,7 +46,7 @@ export class DocsPageComponent {
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Docs</p>
         <h1 class="text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">GenerateUI</h1>
         <p class="max-w-4xl text-lg leading-8 text-slate-600">
-          GenerateUI is a CLI that reads an OpenAPI 3.x spec and generates Angular CRUD screens, typed services, routes, and menu artifacts that you can keep evolving inside your app.
+          GenerateUI is a CLI that reads an OpenAPI 3.x spec and generates Angular CRUD screens, generated Angular services, routes, and menu artifacts that you can keep evolving inside your app.
         </p>
         <p class="text-slate-600">
           This repository is a monorepo. The published CLI package is

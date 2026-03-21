@@ -61,7 +61,7 @@ import { RouterLink } from '@angular/router';
                 Angular-ready
               </div>
               <h1 class="max-w-3xl text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-                Generate Angular screens, typed services, and routes from your OpenAPI.
+                Generate Angular screens, generated Angular services, and routes from your OpenAPI.
               </h1>
               <p class="max-w-2xl text-lg text-slate-600 sm:text-xl">
                 Start from your API contract and get a real Angular foundation you can own and evolve.
@@ -93,7 +93,7 @@ import { RouterLink } from '@angular/router';
               <div class="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">OpenAPI-first</span>
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Angular-ready</span>
-                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Typed services</span>
+                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Generated Angular services</span>
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Safe regeneration</span>
               </div>
             </div>
