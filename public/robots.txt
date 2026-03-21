@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://generate-ui.com/sitemap.xml

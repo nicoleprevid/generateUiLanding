@@ -1,10 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
-
-export const STACKBLITZ_URL =
-  'https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?description=An%20angular-cli%20project%20based%20on%20@angular/animations,%20@angular/common,%20@angular/compiler,%20@angular/core,%20@angular/forms,%20@angular/platform-browser,%20@angular/platform-browser-dynamic,%20@angular/router,%20core-js,%20rxjs,%20tslib%20and%20zone.js&file=.gitignore&template=node&title=Angular%20Starter';
 
 @Component({
   selector: 'app-home-page',
@@ -28,9 +24,7 @@ export const STACKBLITZ_URL =
         class="fixed left-0 right-0 top-0 z-50 border-b border-slate-200/70 bg-[#f7f5f2]/70 backdrop-blur-xl"
       >
         <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <div class="flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-slate-800">
-            Generate UI
-          </div>
+          <div class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-800">Generate UI</div>
           <div class="hidden items-center gap-6 text-sm text-slate-600 md:flex">
             <a class="transition hover:text-slate-900" href="#product">Product</a>
             <a class="transition hover:text-slate-900" href="#demo">Demo</a>
@@ -39,7 +33,7 @@ export const STACKBLITZ_URL =
             <a class="transition hover:text-slate-900" routerLink="/docs">Docs</a>
             <a
               class="transition hover:text-slate-900"
-              href="https://github.com"
+              href="https://github.com/nicoleprevid/GenerateUI"
               target="_blank"
               rel="noreferrer"
             >
@@ -48,15 +42,17 @@ export const STACKBLITZ_URL =
           </div>
           <a
             class="rounded-full border border-slate-300/70 bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
-            href="#demo"
+            href="https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?file=src%2Fmain.ts"
+            target="_blank"
+            rel="noreferrer"
           >
             Try Demo
           </a>
         </nav>
       </header>
 
-      <main class="relative pt-28">
-        <section id="product" class="mx-auto max-w-6xl px-6 pb-16 pt-12">
+      <main class="relative mx-auto max-w-6xl px-6 pb-16 pt-28 sm:pt-32">
+        <section id="product" class="pb-16 pt-12">
           <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
             <div class="space-y-8">
               <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-700 shadow-sm">
@@ -64,16 +60,19 @@ export const STACKBLITZ_URL =
                 <span class="h-1 w-1 rounded-full bg-slate-400"></span>
                 Angular-ready
               </div>
-              <h1 class="text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-                Turn your OpenAPI into a functional backoffice app.
+              <h1 class="max-w-3xl text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
+                Generate Angular screens, typed services, and routes from your OpenAPI.
               </h1>
-              <p class="text-lg text-slate-600 sm:text-xl">
-                CRUD pages, tables, and forms in minutes — regenerate safely when your API changes.
+              <p class="max-w-2xl text-lg text-slate-600 sm:text-xl">
+                Start from your API contract and get a real Angular foundation you can own and evolve.
               </p>
+
               <div class="flex flex-wrap gap-3">
                 <a
                   class="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
-                  href="#demo"
+                  href="https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?file=src%2Fmain.ts"
+                  target="_blank"
+                  rel="noreferrer"
                 >
                   Try the Demo
                 </a>
@@ -90,13 +89,15 @@ export const STACKBLITZ_URL =
                   Read Docs
                 </a>
               </div>
+
               <div class="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">OpenAPI-first</span>
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Angular-ready</span>
-                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Template-driven</span>
-                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Regenerate-safe</span>
+                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Typed services</span>
+                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 shadow-sm">Safe regeneration</span>
               </div>
             </div>
+
             <div class="relative">
               <div
                 class="rounded-3xl border border-slate-200 bg-white/80 p-6 shadow-2xl shadow-slate-900/10 backdrop-blur"
@@ -113,17 +114,17 @@ export const STACKBLITZ_URL =
                   </div>
                   <div class="grid gap-3 sm:grid-cols-2">
                     <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-                      <div class="text-xs uppercase tracking-[0.2em] text-slate-500">Accounts</div>
+                      <div class="text-xs uppercase tracking-[0.2em] text-slate-500">Schemas</div>
                       <div class="mt-3 h-16 rounded-xl bg-gradient-to-br from-emerald-200 to-transparent"></div>
                     </div>
                     <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-                      <div class="text-xs uppercase tracking-[0.2em] text-slate-500">Invoices</div>
+                      <div class="text-xs uppercase tracking-[0.2em] text-slate-500">Routes</div>
                       <div class="mt-3 h-16 rounded-xl bg-gradient-to-br from-sky-200 to-transparent"></div>
                     </div>
                   </div>
                   <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
                     <div class="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-slate-500">
-                      <span>Regenerate Safe</span>
+                      <span>Safe regeneration</span>
                       <span class="rounded-full bg-emerald-100 px-2 py-1 text-emerald-700">
                         No conflicts
                       </span>
@@ -138,7 +139,7 @@ export const STACKBLITZ_URL =
           </div>
         </section>
 
-        <section id="demo" class="mx-auto max-w-6xl px-6 py-16">
+        <section id="demo" class="py-16">
           <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div class="space-y-3">
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Demo</p>
@@ -149,7 +150,7 @@ export const STACKBLITZ_URL =
             </div>
             <a
               class="inline-flex items-center justify-center rounded-full border border-slate-300/70 bg-white px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
-              [href]="stackblitzUrl"
+              href="https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?file=src%2Fmain.ts"
               target="_blank"
               rel="noreferrer"
             >
@@ -161,14 +162,14 @@ export const STACKBLITZ_URL =
           >
             <iframe
               class="h-[620px] w-full"
-              [src]="stackblitzEmbedUrl"
+              src="https://stackblitz.com/edit/stackblitz-starters-byjqc1w8?embed=1&file=src%2Fmain.ts&view=preview&hideNavigation=1&hideExplorer=1"
               title="StackBlitz Demo"
               loading="lazy"
             ></iframe>
           </div>
         </section>
 
-        <section class="mx-auto max-w-6xl px-6 py-16">
+        <section class="py-16">
           <div class="space-y-8">
             <div>
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">How It Works</p>
@@ -215,7 +216,7 @@ export const STACKBLITZ_URL =
           </div>
         </section>
 
-        <section id="docs" class="mx-auto max-w-6xl px-6 py-16">
+        <section class="py-16">
           <div class="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
             <div class="space-y-4">
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Docs</p>
@@ -248,7 +249,7 @@ export const STACKBLITZ_URL =
           </div>
         </section>
 
-        <section id="pricing" class="mx-auto max-w-6xl px-6 py-16">
+        <section id="pricing" class="py-16">
           <div class="space-y-10">
             <div class="space-y-3">
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Pricing</p>
@@ -267,6 +268,7 @@ export const STACKBLITZ_URL =
                 </div>
                 <button
                   class="mt-8 rounded-full border border-slate-300/70 bg-white px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
+                  type="button"
                 >
                   Start Free
                 </button>
@@ -317,7 +319,7 @@ export const STACKBLITZ_URL =
           </div>
         </section>
 
-        <section class="mx-auto max-w-6xl px-6 py-16">
+        <section class="py-16">
           <div class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
             <div class="space-y-4">
               <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">FAQ</p>
@@ -330,9 +332,6 @@ export const STACKBLITZ_URL =
                 <summary class="cursor-pointer text-base font-semibold text-slate-900">
                   Can I regenerate without losing custom code?
                 </summary>
-                <p class="mt-3 text-slate-600">
-                  Yes. Templates are structured to keep your overrides safe during regeneration.
-                </p>
               </details>
               <details
                 class="rounded-2xl border border-slate-200 bg-white/80 p-5 text-sm text-slate-600 shadow-sm backdrop-blur"
@@ -340,9 +339,6 @@ export const STACKBLITZ_URL =
                 <summary class="cursor-pointer text-base font-semibold text-slate-900">
                   Which frameworks are supported?
                 </summary>
-                <p class="mt-3 text-slate-600">
-                  Angular-first today, with more frontend targets on the roadmap.
-                </p>
               </details>
               <details
                 class="rounded-2xl border border-slate-200 bg-white/80 p-5 text-sm text-slate-600 shadow-sm backdrop-blur"
@@ -350,41 +346,12 @@ export const STACKBLITZ_URL =
                 <summary class="cursor-pointer text-base font-semibold text-slate-900">
                   Can we customize generated UI components?
                 </summary>
-                <p class="mt-3 text-slate-600">
-                  Yes. The generated UI is componentized and isolated, so teams can edit each UI component freely.
-                </p>
               </details>
             </div>
           </div>
         </section>
-
-        <section class="mx-auto max-w-6xl px-6 py-16">
-          <div
-            class="rounded-3xl border border-slate-200 bg-white/90 p-10 text-center shadow-2xl shadow-slate-900/10 backdrop-blur"
-          >
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Ready</p>
-            <h2 class="mt-4 text-3xl font-semibold text-slate-900 sm:text-4xl">Stop wasting weeks on CRUD.</h2>
-            <a
-              class="mt-6 inline-flex rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
-              href="#demo"
-            >
-              Try the Demo
-            </a>
-          </div>
-        </section>
       </main>
-
-      <footer class="border-t border-slate-200/70 py-8">
-        <div class="mx-auto max-w-6xl px-6 text-sm text-slate-500">© Generate UI</div>
-      </footer>
     </div>
   `
 })
-export class HomePageComponent {
-  private readonly sanitizer = inject(DomSanitizer);
-
-  readonly stackblitzUrl = STACKBLITZ_URL;
-  readonly stackblitzEmbedUrl: SafeResourceUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-    `${STACKBLITZ_URL}?embed=1&view=preview&hideNavigation=1&hideExplorer=1`
-  );
-}
+export class HomePageComponent {}

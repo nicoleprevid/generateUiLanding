@@ -17,7 +17,7 @@ import { RouterLink } from '@angular/router';
             <a class="transition hover:text-slate-900" routerLink="/">Home</a>
             <a class="transition hover:text-slate-900" routerLink="/plan/dev">Dev Plan</a>
             <a class="transition hover:text-slate-900" routerLink="/docs">Docs</a>
-            <a class="transition hover:text-slate-900" href="https://github.com" target="_blank" rel="noreferrer">
+            <a class="transition hover:text-slate-900" href="https://github.com/nicoleprevid/GenerateUI" target="_blank" rel="noreferrer">
               GitHub
             </a>
           </div>
