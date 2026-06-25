@@ -16,7 +16,6 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
           </a>
           <div class="hidden items-center gap-6 text-sm text-slate-600 md:flex">
             <a class="transition hover:text-slate-900" routerLink="/">Home</a>
-            <a class="transition hover:text-slate-900" routerLink="/plan/dev">Dev Plan</a>
             <a class="transition hover:text-slate-900" routerLink="/docs">Docs</a>
             <a class="transition hover:text-slate-900" href="https://github.com/nicoleprevid/GenerateUI" target="_blank" rel="noreferrer">
               GitHub
@@ -24,9 +23,11 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
           </div>
           <a
             class="rounded-full border border-slate-300/70 bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-900 shadow-sm transition hover:bg-slate-50"
-            routerLink="/plan/dev"
+            href="https://github.com/nicoleprevid/GenerateUI"
+            target="_blank"
+            rel="noreferrer"
           >
-            Dev Plan
+            View on GitHub
           </a>
         </nav>
       </header>
@@ -46,12 +47,15 @@ export class DocsPageComponent {
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Docs</p>
         <h1 class="text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">GenerateUI</h1>
         <p class="max-w-4xl text-lg leading-8 text-slate-600">
-          GenerateUI is a CLI that reads an OpenAPI 3.x spec and generates Angular CRUD screens, generated Angular services, routes, and menu artifacts that you can keep evolving inside your app.
+          GenerateUI is an open source CLI that reads an OpenAPI 3.x spec and generates Angular CRUD screens, generated Angular services, routes, and menu artifacts so your API can be used through a simple visual interface.
         </p>
         <p class="text-slate-600">
           This repository is a monorepo. The published CLI package is
           <code class="rounded bg-slate-100 px-2 py-1 text-sm">generate-ui-cli</code>.
         </p>
+        <div class="rounded-2xl border border-orange-200 bg-orange-50 px-4 py-3 text-sm text-orange-900">
+          Use your OpenAPI spec to give people a cleaner, easier way to work with your API through forms, listings, and navigation that feel like a product.
+        </div>
       </section>
 
       <section class="space-y-4">
@@ -191,8 +195,9 @@ generate-ui angular</code></pre>
         </ul>
         <p class="text-slate-600">Merge generated vs customized files:</p>
         <pre class="overflow-x-auto rounded-xl bg-slate-900 p-4 text-sm text-slate-100"><code>generate-ui merge --feature ProductsAdmin</code></pre>
-        <p class="text-slate-600">Optional authentication flow for licensed/dev features:</p>
-        <pre class="overflow-x-auto rounded-xl bg-slate-900 p-4 text-sm text-slate-100"><code>generate-ui login</code></pre>
+        <p class="text-slate-600">
+          No paid activation flow is required. The project is positioned as open source, so you can install the CLI and start generating immediately.
+        </p>
       </section>
 
       <section class="space-y-4">
